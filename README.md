@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Next.js**
 
-- 📝 I regularly write articles on [www.linkedin.com/in/abdulrahman-kallas-9b592b214](www.linkedin.com/in/abdulrahman-kallas-9b592b214)
+- 📝 I regularly write articles on [LinkedIn](www.linkedin.com/in/abdulrahman-kallas-9b592b214)
 
 - 💬 Ask me about **React**
 
